@@ -1,0 +1,3 @@
+"""
+vendorbridge project package.
+"""
